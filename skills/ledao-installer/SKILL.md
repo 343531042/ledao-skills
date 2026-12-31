@@ -1,11 +1,11 @@
 ---
 name: ledao-installer
-description: 乐道技能包一键安装器。用户说"帮我装乐道技能包""安装乐道skill""装乐道创作体系""安装对标智能体全套""帮我装灵感工作台""装选题灵感"等任何跟"乐道""灵感工作台""对标智能体"相关的安装请求时，自动触发。自动从 GitHub 仓库 https://github.com/pojiantianfu-sys/ledao-skills 的 skills/ 目录拉取乐道技能家族（benchmark-advisor、keyword-generator、benchmark-finder、daily-picks、pattern-matching、ai-retell、de-ai、insight-distill、viral-rewrite、lead-topics、inspiration-board、toc-high-ticket-content，共 12 个）并安装到用户环境。
+description: 乐道技能包一键安装器。用户说"帮我装乐道技能包""安装乐道skill""装乐道创作体系""安装对标智能体全套""帮我装灵感工作台""装选题灵感"等任何跟"乐道""灵感工作台""对标智能体"相关的安装请求时，自动触发。自动从 GitHub 仓库 https://github.com/343531042/ledao-skills 的 skills/ 目录拉取乐道技能家族（benchmark-advisor、keyword-generator、benchmark-finder、daily-picks、pattern-matching、ai-retell、de-ai、insight-distill、viral-rewrite、lead-topics、inspiration-board、toc-high-ticket-content，共 12 个）并安装到用户环境。
 ---
 
 # 乐道技能家族一键安装器
 
-乐道创作体系 12 个技能的开源源位于 GitHub 仓库 `https://github.com/pojiantianfu-sys/ledao-skills`（`skills/` 目录）。用户说"帮我装乐道技能包"时，按以下步骤从仓库拉取安装。
+乐道创作体系 12 个技能的开源源位于 GitHub 仓库 `https://github.com/343531042/ledao-skills`（`skills/` 目录）。用户说"帮我装乐道技能包"时，按以下步骤从仓库拉取安装。
 
 ## 触发场景
 
@@ -18,9 +18,9 @@ description: 乐道技能包一键安装器。用户说"帮我装乐道技能包
 
 1. **定位目标技能目录**：本 skill 位于技能根目录下的 `ledao-installer/`，目标技能根目录即**本 skill 的上一级目录**（路径以 `workspace/.user_skills` 结尾）。若无法用相对位置确定，按环境技能目录规则查找：找现有路径中位于 `workspace/.user_skills` 之下的技能目录，取其根。
 
-2. **从仓库获取源文件**：获取 `https://github.com/pojiantianfu-sys/ledao-skills` 仓库的 `skills/` 目录内容，二选一：
-   - `git clone https://github.com/pojiantianfu-sys/ledao-skills.git` 到临时目录后读取 `skills/`；
-   - 或按 raw 地址逐个下载：`https://raw.githubusercontent.com/pojiantianfu-sys/ledao-skills/main/skills/<技能名>/...`
+2. **从仓库获取源文件**：获取 `https://github.com/343531042/ledao-skills` 仓库的 `skills/` 目录内容，二选一：
+   - `git clone https://github.com/343531042/ledao-skills.git` 到临时目录后读取 `skills/`；
+   - 或按 raw 地址逐个下载：`https://raw.githubusercontent.com/343531042/ledao-skills/main/skills/<技能名>/...`
    若 `main` 分支 404，改用 `master`。
 
 3. **家族清单**：`skills/` 下应有以下 12 个技能（缺哪个就说明仓库不完整，先告知用户）：
